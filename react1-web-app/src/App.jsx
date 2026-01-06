@@ -6,10 +6,10 @@ import Item from './components/Item'
 
 function App() {
   const [students, setStudents] = useState([
-    { id: 1, name: "เสก", gender: "Male" },
-    { id: 2, name: "สรรค์", gender: "Female" },
-    { id: 3, name: "เกตุ", gender: "Male" },
-    { id: 4, name: "ทอง", gender: "Female" }
+    { id: 1, name: "บอส", gender: "Male" },
+    { id: 2, name: "ใบเฟิร์น", gender: "Female" },
+    { id: 3, name: "เสก", gender: "Male" },
+    { id: 4, name: "มังกร", gender: "Female" }
   ])
 
   const [theme, setTheme] = useState("light")
